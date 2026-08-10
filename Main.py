@@ -1,3 +1,14 @@
+from fastapi import FastAPI
+from app.controllers.controller import router as item_router
+
+app = FastAPI(title="MVC Layered REST API")
+
+app.include_router(item_router)
+
+@app.get("/")
+def root():
+    return {"message": "API is running"}
+
 class BankAccount:
     """Base bank account used by checking and savings accounts."""
 
