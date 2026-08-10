@@ -1,2 +1,2 @@
-from models import Customer
-from repositories import customers
+from models.models import Customer
+from data import customers
