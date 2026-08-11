@@ -10,6 +10,6 @@ class Repository:
 
     def get_by_id(self, customer_id: int) -> Customer | None:
         for Customer in customers:
-            if customer.id == customer_id:
-                return customer
+            if Customer.id == customer_id:
+                return Customer
         return None
